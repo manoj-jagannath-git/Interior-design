@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — CasaNova Interiors</title>
+  <meta name="description" content="CasaNova Interiors — modern interior design studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+  <script defer src="/js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/index.html" aria-label="CasaNova Interiors Home">
+        <!-- Inline SVG logo placeholder -->
+        <svg class="logo-mark" width="36" height="36" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CasaNova logo">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0%" stop-color="#111"/>
+              <stop offset="100%" stop-color="#555"/>
+            </linearGradient>
+          </defs>
+          <rect x="8" y="16" width="48" height="32" rx="6" fill="url(#g)"/>
+          <path d="M16 28 L32 16 L48 28" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" />
+          <rect x="26" y="34" width="12" height="14" rx="2" fill="white" />
+        </svg>
+        <span class="logo-type">CasaNova</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="siteNav">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+      <nav id="siteNav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/index.html" data-nav="home">Home</a></li>
+          <li><a href="/services.html" data-nav="services">Services</a></li>
+          <li><a href="/contact.html" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero thin">
+      <div class="container">
+        <h1>Contact</h1>
+        <p>Tell us about your space. We’ll get back within one business day.</p>
+      </div>
+    </section>
+
+    <section class="container contact-wrap">
+      <form id="contactForm" novalidate>
+        <div class="grid-2">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required placeholder="Your full name" />
+            <small class="error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="name@example.com" />
+            <small class="error" aria-live="polite"></small>
+          </div>
+        </div>
+        <div class="field">
+          <label for="service">Service</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option>Consultation</option>
+            <option>Concept & Moodboards</option>
+            <option>Design & Documentation</option>
+            <option>Execution Oversight</option>
+          </select>
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Tell us about your project..."></textarea>
+          <small class="error" aria-live="polite"></small>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn primary">Send message</button>
+          <p class="form-note">This demo form runs locally and does not send emails.</p>
+        </div>
+      </form>
+      <aside class="contact-aside">
+        <h3>Studio</h3>
+        <p>CasaNova Interiors<br/>Bandra West, Mumbai</p>
+        <p><a href="mailto:hello@casanova.example">hello@casanova.example</a><br/><a href="tel:+919999999999">+91 99999 99999</a></p>
+        <h3>Hours</h3>
+        <p>Mon–Fri · 10:00–18:00 IST</p>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> CasaNova Interiors · All rights reserved.</p>
+      <p><a href="/contact.html">Book a free consultation →</a></p>
+    </div>
+  </footer>
+</body>
+</html>

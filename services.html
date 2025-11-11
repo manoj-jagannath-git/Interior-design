@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services — CasaNova Interiors</title>
+  <meta name="description" content="CasaNova Interiors — modern interior design studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+  <script defer src="/js/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/index.html" aria-label="CasaNova Interiors Home">
+        <!-- Inline SVG logo placeholder -->
+        <svg class="logo-mark" width="36" height="36" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CasaNova logo">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0%" stop-color="#111"/>
+              <stop offset="100%" stop-color="#555"/>
+            </linearGradient>
+          </defs>
+          <rect x="8" y="16" width="48" height="32" rx="6" fill="url(#g)"/>
+          <path d="M16 28 L32 16 L48 28" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" />
+          <rect x="26" y="34" width="12" height="14" rx="2" fill="white" />
+        </svg>
+        <span class="logo-type">CasaNova</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="siteNav">
+        <span class="sr-only">Toggle navigation</span>
+        ☰
+      </button>
+      <nav id="siteNav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/index.html" data-nav="home">Home</a></li>
+          <li><a href="/services.html" data-nav="services">Services</a></li>
+          <li><a href="/contact.html" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero thin">
+      <div class="container">
+        <h1>Services</h1>
+        <p>Flexible packages for homes, offices, and hospitality spaces.</p>
+      </div>
+    </section>
+
+    <section class="container services-list">
+      <article class="service">
+        <h2>Consultation (Free)</h2>
+        <p>30-minute video call to discuss goals, budget, and timeline.</p>
+        <ul>
+          <li>Needs assessment</li>
+          <li>Style direction</li>
+          <li>Next steps roadmap</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <h2>Concept & Moodboards</h2>
+        <p>Visual direction with color, materials, and layout options.</p>
+        <ul>
+          <li>2–3 concept routes</li>
+          <li>Revisions included</li>
+          <li>Estimated budget & schedule</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <h2>Design & Documentation</h2>
+        <p>Detailed drawings and specs ready for vendors and execution.</p>
+        <ul>
+          <li>Floor plans & elevations</li>
+          <li>Material & fixture schedules</li>
+          <li>3D views where needed</li>
+        </ul>
+      </article>
+
+      <article class="service">
+        <h2>Execution Oversight</h2>
+        <p>On-site coordination, quality checks, and vendor management.</p>
+        <ul>
+          <li>Site visits & reporting</li>
+          <li>Vendor coordination</li>
+          <li>Final styling & handover</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> CasaNova Interiors · All rights reserved.</p>
+      <p><a href="/contact.html">Book a free consultation →</a></p>
+    </div>
+  </footer>
+</body>
+</html>
